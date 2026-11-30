@@ -650,7 +650,7 @@ To get a better sense of each mode, you can run the tutorial as described in the
 
 Please cite our work if you use **StarCrew** in your research:
 
-Lizcano-Salas, A.F.; Ryberg, M.; Vogan, A.A. (2026). StarCrew: A pipeline for exploratory analysis of Starship cargo allowed the identification of a conserved pseudokinase [Manuscript in preparation].
+Lizcano-Salas, A.F.; Ryberg, M.; Vogan, A.A. (2026). StarCrew: A pipeline for exploratory analysis of Starship cargo. *bioRxiv*. https://doi.org/10.64898/2026.11.19.767472
 
 StarCrew is a Workflow that calls different bioinformatic software, for that reason any publication of results obtained by StarCrew required the citation of the tools that were called.
 
